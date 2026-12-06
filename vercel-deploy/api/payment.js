@@ -14,8 +14,8 @@ module.exports = async function handler(req, res) {
     try {
       // ===== ĐỔI TÀI KHOẢN: SỬA 2 DÒNG NÀY RỒI COMMIT =====
       const config = {
-        isdn:     '84866793764',
-        token:    'eca307fe-f292-4a5d-9c56-98c06a7ef885-d2ViXzg0ODY2NzkzNzY0',
+        isdn:     '84392746152',
+        token:    'bf455ef6-24ff-4bab-a8b0-89a5ee95b90e-d2ViXzg0MzkyNzQ2MTUy',
         lang:     'vi',
         pay_code: 'topup_web'
       };
